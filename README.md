@@ -29,7 +29,7 @@ Atuo na interseção entre **Engenharia de Software**, **Segurança de Aplicaç�
 | [**PlanejAI**](https://github.com/eduardo-hgombrade/planejai) | Aplicação web de educação e diagnóstico financeiro com insights gerados por IA, formulário multi-etapas e histórico local de simulações. *(Bootcamp Santander 2026 – AI React Front-end)* | `React` • `TypeScript` • `Vite` • `Context API` • `IA Generativa` |
 | [**Senhas em Risco**](https://github.com/eduardo-hgombrade/projeto-seguranca-senhas) | Pipeline de Big Data e análise exploratória de segurança de credenciais, com processamento estruturado e geração de visualizações analíticas. | `Python` • `Pandas` • `Parquet` • `Google Colab` • `Big Data` |
 | [**FutebolPlacar**](https://github.com/eduardo-hgombrade/futebolplacar) | Sistema web preditivo de partidas da Premier League com processamento local de bases CSV e persistência relacional. | `Python` • `Flask` • `SQLite` • `Pandas` • `SciPy` |
-| [**Bookfy**](https://github.com/eduardo-hgombrade/proj18set) | Aplicação web Full Stack de catálogo de livros estruturada com arquitetura MVC e padrão DAO. | `PHP` • `JavaScript` • `HTML5` • `CSS3` • `SQL` |
+| [**Bookfy**](https://github.com/GuilhermeVeronesi7/proj18set) | Aplicação web Full Stack de catálogo de livros desenvolvida em equipe, estruturada com arquitetura MVC e padrão DAO. | `PHP` • `JavaScript` • `HTML5` • `CSS3` • `SQL` |
 
 ---
 
