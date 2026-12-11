@@ -1,6 +1,6 @@
 # Olá, eu sou o Eduardo Hennes Gombrade 👋
 
-Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** na **Unimetrocamp Wyden** (4º semestre | previsão de conclusão: 07/2027) e **Estudante Auxiliar de Pesquisador em Iniciação Científica (PIBICT 2026–2027)** na área de **Segurança Cibernética aplicada ao Desenvolvimento de Software com IA**[cite: 5].
+Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** na **Unimetrocamp Wyden** (4º semestre | previsão de conclusão: 07/2027) e **Estudante Auxiliar de Pesquisador em Iniciação Científica (PIBICT 2026–2027)** na área de **Segurança Cibernética aplicada ao Desenvolvimento de Software com IA**.
 
 Atuo na interseção entre **Engenharia de Software**, **Segurança de Aplicações (AppSec)** e **Dados & IA**, construindo soluções que unem arquitetura limpa, validação de dados e automação inteligente.
 
@@ -12,13 +12,13 @@ Atuo na interseção entre **Engenharia de Software**, **Segurança de Aplicaç�
 ### 🔬 Pesquisa & Destaque Acadêmico
 
 * **Iniciação Científica — HexStrike AI MCP Agents (PIBICT 2026–2027)** *(Repositório Privado — Pesquisa Institucional)*
-  * Pesquisa orientada pelo Prof. Dr. Alexandre Melo Braga sobre o uso de assistentes de IA como apoio à segurança cibernética durante o desenvolvimento de software (foco em Java, OWASP/CWE e avaliação empírica por Matriz de Confusão)[cite: 5].
-  * Atuação na arquitetura e orquestração de ferramentas de ataque e defesa via protocolo **MCP** (**HexStrike AI**, **Nmap**, **Nuclei**, **httpx** e **Ollama**), além do módulo de controle e auditoria de métricas[cite: 5].
+  * Pesquisa orientada pelo Prof. Dr. Alexandre Melo Braga sobre o uso de assistentes de IA como apoio à segurança cibernética durante o desenvolvimento de software (foco em Java, OWASP/CWE e avaliação empírica por Matriz de Confusão).
+  * Atuação na arquitetura e orquestração de ferramentas de ataque e defesa via protocolo **MCP** (**HexStrike AI**, **Nmap**, **Nuclei**, **httpx** e **Ollama**), além do módulo de controle e auditoria de métricas.
 
 * **JuniorBank & JuniorBankTheGame** *(Repositório Privado — Projeto Acadêmico LTD / Apresentado no SeNAS 2026.2)*
-  * Liderança técnica e desenvolvimento de ecossistema de educação financeira e crédito responsável[cite: 5].
-  * **Módulo Web (`junior-bank`):** API RESTful em **Java 17, Spring Boot 3, Spring Security, Spring Data JPA, H2 e JUnit 5**, aplicando arquitetura em camadas, DTOs, tratamento global de exceções, Padrão Strategy e regras de negócio financeiras[cite: 5].
-  * **Módulo Gamificado (`junior-the-game`):** Aplicação **Java SE + JDBC** com servidor web integrado, hashing de PIN e testes unitários[cite: 5].
+  * Liderança técnica e desenvolvimento de ecossistema de educação financeira e crédito responsável.
+  * **Módulo Web (`junior-bank`):** API RESTful em **Java 17, Spring Boot 3, Spring Security, Spring Data JPA, H2 e JUnit 5**, aplicando arquitetura em camadas, DTOs, tratamento global de exceções, Padrão Strategy e regras de negócio financeiras.
+  * **Módulo Gamificado (`junior-the-game`):** Aplicação **Java SE + JDBC** com servidor web integrado, hashing de PIN e testes unitários.
 
 ---
 
